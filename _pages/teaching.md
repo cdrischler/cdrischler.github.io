@@ -24,7 +24,7 @@ I taught the course in **Fall 2023**, **Fall 2024**, and **Fall 2025** (~12 stud
 
 The first semester of the core **graduate** sequence in statistical mechanics, covering equilibrium and non-equilibrium systems with many degrees of freedom. Topics include ensembles and partition functions, classical and quantum ideal gases, interacting systems, mean-field theory, phase transitions and critical phenomena, and selected non-equilibrium phenomena such as the Boltzmann equation and transport.
 
-I'm teaching the course for the first time in **Spring 2027**.
+I'm teaching the course for the first time in **Spring 2027** (~12 students expected).
 
 ## PHYS 6900: Computational Physics Summer Tutorials
 
