@@ -15,7 +15,7 @@ Hello, I'm Christian Drischler. I'm working at the [Institute of Nuclear and Par
 
 My research at the intersection of **theoretical nuclear physics** and **nuclear astrophysics** centers on three interconnected thrusts. I derive microscopic constraints on the nuclear equation of state (EOS) and explore their implications for the structure and evolution of neutron stars. To obtain these constraints, I develop advanced methods for solving the many-body Schrödinger equation using microscopic nuclear interactions derived from chiral effective field theory (EFT). I complement these theoretical calculations with Bayesian statistical methods, fast and accurate emulators, and other AI/ML techniques to quantify uncertainties and enable robust comparisons among nuclear theory, laboratory experiments, and multimessenger observations.
 
-This work has been recognized with a 2024 NSF CAREER Award. 
+This work has been recognized with a [2024 NSF CAREER Award](https://www.ohio.edu/news/2024/09/dr-christian-drischler-receives-2024-nsf-career-award-advance-research-educate). 
 
 Learn more about my [research](/research/index.html), [publications](/publications/index.html), [talks](/talks/index.html), and [teaching](/teaching/index.html).
 
@@ -40,6 +40,7 @@ Learn more about my [research](/research/index.html), [publications](/publicatio
 * **Joshua Maldonado**'s first-author paper on greedy emulators, based on his M.S. thesis, was published in [Phys. Rev. C](https://doi.org/10.1103/k77q-f82l), August 2025
 * **Grace Eichler** graduated from the Honors Tutorial College with a [thesis](http://rave.ohiolink.edu/etdc/view?acc_num=ouhonors1745511553163446) on neutron star structure, May 2025
 * Our work on neutron "starquakes" was [featured by Phys.org](https://phys.org/news/2025-02-neutron-starquakes-scientists-nuclear.html), February 2025
+* I received an NSF CAREER Award to advance research and education on nuclear matter ([Ohio University story](https://www.ohio.edu/news/2024/09/dr-christian-drischler-receives-2024-nsf-career-award-advance-research-educate)), September 2024
 
 ## Ohio University and INPP resources
 
