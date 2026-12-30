@@ -37,7 +37,7 @@ Learn more about my [research](/research/index.html), [publications](/publicatio
 * Our paper introducing [GPDiff](https://github.com/ohiou-inpp-ntg/GPDiff), led by Yoon, was published in [Phys. Rev. C](https://doi.org/10.1103/zrv1-zb5b), December 2026
 * **Camden Kilton** presented a poster on Gaussian process modeling of the nuclear equation of state at the [Conference Experience for Undergraduates (CEU)](https://engage.aps.org/dnp/resources/ceu) in Philadelphia, supported by an award from the OHIO Undergraduate Travel Fund, October 2026
 * **Abhinav Giri** attended the [National Nuclear Physics Summer School](https://www.int.washington.edu/index.php/programs-and-workshops/nnpss-2026) in Seattle and gave a talk on active learning emulators, July 2026
-* Our work on emulating proton-deuteron scattering was [featured by Quantum Zeitgeist](https://quantumzeitgeist.com/learning-reduced-basis-method-active-emulate-proton-deuteron-scattering/), November 2025
+* I gave a public [Science Café](https://www.ohio.edu/news/2025/11/science-cafe-focus-strong-force-awakens-neutron-star-story-nov-12) at Ohio University, *The Strong Force Awakens: A Neutron Star Story* ([video](https://www.youtube.com/watch?v=0BK1xyjJ0UQ)), November 2025
 * **Joshua Maldonado**'s first-author paper on greedy emulators, based on his M.S. thesis, was published in [Phys. Rev. C](https://doi.org/10.1103/k77q-f82l), August 2025
 * **Grace Eichler** graduated from the Honors Tutorial College with a [thesis](http://rave.ohiolink.edu/etdc/view?acc_num=ouhonors1745511553163446) on neutron star structure, May 2025
 * Our work on neutron "starquakes" was [featured by Phys.org](https://phys.org/news/2025-02-neutron-starquakes-scientists-nuclear.html), February 2025

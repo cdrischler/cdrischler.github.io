@@ -118,5 +118,10 @@ var addressPoints = [
     "Lexington, KY, USA",
     38.0464066,
     -84.4970393
+  ],
+  [
+    "Newport News, VA, USA",
+    36.9786449,
+    -76.4321089
   ]
 ];

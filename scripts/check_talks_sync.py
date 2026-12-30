@@ -11,7 +11,7 @@ import re
 import sys
 from pathlib import Path
 
-SINCE = "2022-08-01"  # the vault covers talks since joining Ohio University
+SINCE = "2022-08-16"  # the vault covers talks since joining Ohio University
 MONTHS = "January February March April May June July August September October November December".split()
 WEBSITE = Path(__file__).resolve().parent.parent / "_pages" / "talks.md"
 
