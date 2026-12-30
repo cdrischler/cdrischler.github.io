@@ -32,6 +32,7 @@ Learn more about my [research](/research/index.html), [publications](/publicatio
 
 ## Group news
 
+* I'm co-organizing the workshop [Theory-Guided Emulation in the Age of Data-Driven Science](https://indico.ectstar.eu/event/303/) at ECT\* in Trento, Italy, on July 26–30, 2027. Registration opens on March 29, 2027. December 2026
 * **Yoon Gyu Lee** defended his dissertation in August and was hooded at Ohio University's Fall Commencement ([video](https://youtu.be/83OqX9SvLXk?t=6491)). Congratulations, Dr. Lee! December 2026
 * Our paper introducing [GPDiff](https://github.com/ohiou-inpp-ntg/GPDiff), led by Yoon, was published in [Phys. Rev. C](https://doi.org/10.1103/zrv1-zb5b), December 2026
 * **Camden Kilton** presented a poster on Gaussian process modeling of the nuclear equation of state at the [Conference Experience for Undergraduates (CEU)](https://engage.aps.org/dnp/resources/ceu) in Philadelphia, supported by an award from the OHIO Undergraduate Travel Fund, October 2026
