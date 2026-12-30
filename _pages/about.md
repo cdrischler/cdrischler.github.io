@@ -32,19 +32,14 @@ Learn more about my [research](/research/index.html), [publications](/publicatio
 
 ## Group news
 
-* **Yoon Gyu Lee** graduated with his Ph.D. and was hooded at Ohio University's Fall Commencement ([video](https://youtu.be/83OqX9SvLXk?t=6491)). Congratulations, Dr. Lee! December 2026
+* **Yoon Gyu Lee** defended his dissertation in August and was hooded at Ohio University's Fall Commencement ([video](https://youtu.be/83OqX9SvLXk?t=6491)). Congratulations, Dr. Lee! December 2026
 * Our paper introducing [GPDiff](https://github.com/ohiou-inpp-ntg/GPDiff), led by Yoon, was published in [Phys. Rev. C](https://doi.org/10.1103/zrv1-zb5b), December 2026
-* **Camden Kilton** was selected for the [Conference Experience for Undergraduates (CEU)](https://engage.aps.org/dnp/resources/ceu) at the 2026 APS DNP Fall Meeting in Philadelphia, where he presented a poster on Gaussian process modeling of the nuclear equation of state. He also received an award from the OHIO Undergraduate Travel Fund to support his trip. Congratulations, Camden! October 2026
-* **Yoon Gyu Lee** successfully defended his dissertation, August 2026
-* **Abhinav Giri** attended the [National Nuclear Physics Summer School](https://www.int.washington.edu/index.php/programs-and-workshops/nnpss-2026) in Seattle, where he also gave a talk on active learning emulators, July 2026
-
-## In the news
-
-* [Reduced Basis Method and Active Learning Emulate Proton-Deuteron Scattering, Reducing Computational Costs](https://quantumzeitgeist.com/learning-reduced-basis-method-active-emulate-proton-deuteron-scattering/), November 2025
-* [Starquakes Unlock Mysteries of Matter in the Densest Stars](https://scitechdaily.com/starquakes-unlock-mysteries-of-matter-in-the-densest-stars/), February 2025
-* [By studying neutron 'starquakes,' scientists hope to transform their understanding of nuclear matter](https://phys.org/news/2025-02-neutron-starquakes-scientists-nuclear.html), February 2025
-* [Dr. Christian Drischler receives 2024 NSF CAREER Award to advance research, educate students and community](https://www.ohio.edu/news/2024/09/dr-christian-drischler-receives-2024-nsf-career-award-advance-research-educate), September 2024
-* [Ohio University physicists aim to bring artificial intelligence, machine learning and computational tools to nation's researchers](https://www.ohio.edu/news/2023/09/ohio-university-physicists-aim-bring-artificial-intelligence-machine-learning), September 2023
+* **Camden Kilton** presented a poster on Gaussian process modeling of the nuclear equation of state at the [Conference Experience for Undergraduates (CEU)](https://engage.aps.org/dnp/resources/ceu) in Philadelphia, supported by an award from the OHIO Undergraduate Travel Fund, October 2026
+* **Abhinav Giri** attended the [National Nuclear Physics Summer School](https://www.int.washington.edu/index.php/programs-and-workshops/nnpss-2026) in Seattle and gave a talk on active learning emulators, July 2026
+* Our work on emulating proton-deuteron scattering was [featured by Quantum Zeitgeist](https://quantumzeitgeist.com/learning-reduced-basis-method-active-emulate-proton-deuteron-scattering/), November 2025
+* **Joshua Maldonado**'s first-author paper on greedy emulators, based on his M.S. thesis, was published in [Phys. Rev. C](https://doi.org/10.1103/k77q-f82l), August 2025
+* **Grace Eichler** graduated from the Honors Tutorial College with a [thesis](http://rave.ohiolink.edu/etdc/view?acc_num=ouhonors1745511553163446) on neutron star structure, May 2025
+* Our work on neutron "starquakes" was [featured by Phys.org](https://phys.org/news/2025-02-neutron-starquakes-scientists-nuclear.html), February 2025
 
 ## Ohio University and INPP resources
 
