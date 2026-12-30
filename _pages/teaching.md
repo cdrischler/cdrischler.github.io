@@ -12,7 +12,7 @@ Below is an overview of the courses I have taught at Ohio University, along with
 
 The second **undergraduate** course in an algebra-based introductory physics sequence, open to students from all disciplines. Topics include electricity and magnetism, waves and optics, relativity, quantum physics, atomic physics, and nuclear physics. The four-credit course combines three hours of weekly lecture with a two-hour laboratory. I developed comprehensive lecture notes and assignments. 
 
-I co-taught the course in **Spring 2026** with M. Lucas (~240 students), and I’m currently teaching it independently in **Fall 2026**, including laboratory coordination (~90 students).
+I co-taught the course in **Spring 2026** with M. Lucas (~240 students), and taught it independently in **Fall 2026**, including laboratory coordination (~90 students).
 
 ## PHYS 5071: Computer Simulation Methods in Physics
 
@@ -22,9 +22,9 @@ I taught the course in **Fall 2023**, **Fall 2024**, and **Fall 2025** (~12 stud
 
 ## PHYS 6011: Statistical Mechanics I
 
-The first semester of the core **graduate** sequence in statistical mechanics.
+The first semester of the core **graduate** sequence in statistical mechanics, covering equilibrium and non-equilibrium systems with many degrees of freedom. Topics include ensembles and partition functions, classical and quantum ideal gases, interacting systems, mean-field theory, phase transitions and critical phenomena, and selected non-equilibrium phenomena such as the Boltzmann equation and transport.
 
-I will teach the course for the first time in **Spring 2027**.
+I'm teaching the course for the first time in **Spring 2027**.
 
 ## PHYS 6900: Computational Physics Summer Tutorials
 

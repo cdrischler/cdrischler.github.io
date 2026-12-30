@@ -62,7 +62,7 @@ My research is at the intersection of theoretical nuclear physics and nuclear as
 
 * PHYS 2002: Introduction to Physics (spring 2026, fall 2026)
 * PHYS 5071: Computer Simulation Methods in Physics (fall 2023, fall 2024, fall 2025)
-* PHYS 6011: Statistical Mechanics I (spring 2027, upcoming)
+* PHYS 6011: Statistical Mechanics I (spring 2027)
 * PHYS 6900: [Computational Physics Summer Tutorials](https://github.com/cdrischler/compphysics-summer-tutorials) (summer 2023, summer 2024, summer 2025), course developed
 * PHYS 8501: Research Seminar in Nuclear and Particle Physics and Journal Club (spring 2023, spring 2025)
 
@@ -95,6 +95,7 @@ Additional information is available on the [Teaching page](/teaching/).
 
 ## Workshop and conference organization
 
+* Workshop organizer, [Theory-Guided Emulation in the Age of Data-Driven Science](https://indico.ectstar.eu/event/303/), ECT*, Trento, Italy (co-organizers: S. Brolli, P. Mlinarić, A. Scalesi), July 26–30, 2027
 * Session convener, "Nuclear Structure for Neutrinos and Astrophysics: Nuclear Matrix Elements for Neutrino and Dark Matter Interactions; Reaction Rates; Equation of State" at the 15th Conference on the Intersections of Particle and Nuclear Physics ([CIPANP 2025](https://agenda.hep.wisc.edu/event/2257/)), University of Wisconsin (co-conveners: I. Tews, A. McCoy), June 9–13, 2025
 * Program organizer, 2024 MITP program [Uncertainty Quantification in Nuclear Physics](https://indico.mitp.uni-mainz.de/event/356/), Mainz Institute for Theoretical Physics (MITP), Johannes Gutenberg University Mainz (co-organizers: W. Jiang, T. Miyagi, J. Sobczyk), June 24–28, 2024
 
