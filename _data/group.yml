@@ -5,24 +5,29 @@
 # role: "graduate student", "undergraduate student", "postdoctoral researcher", "summer graduate student"
 
 current:
+  - name: José Fuentealba Bustamante
+    role: graduate student
+    start: 2027
+    cv: working on machine learning for optical potentials
   - name: Camden Kilton
     role: undergraduate student
     start: 2026
     cv: working on Gaussian Process modeling of the nuclear equation of state
-  - name: Luigi Spreafico
-    role: graduate student
-    start: 2026
-    cv: working on many-body perturbation theory for the nuclear equation of state and single-particle energies
   - name: Abhinav Giri
     role: graduate student
     start: 2025
     cv: working on developing active learning scattering emulators and Bayesian calibration of chiral nucleon-nucleon forces
-  - name: Yoon Gyu Lee
-    role: graduate student
-    start: 2023
-    cv: defended his dissertation _Quantifying Correlated Uncertainties in Microscopic Nuclear Equation of State Calculations with Gaussian Processes_ on August 11, 2026
 
 past:
+  - name: Yoon Gyu Lee
+    role: graduate student
+    period: 2023–2026
+    about: Ph.D. thesis 2026
+    cv: "Ph.D. thesis: Quantifying Correlated Uncertainties in Microscopic Nuclear Equation of State Calculations with Gaussian Processes (2026)"
+  - name: Luigi Spreafico
+    role: graduate student
+    period: 2026
+    cv: working on many-body perturbation theory for the nuclear equation of state and single-particle energies
   - name: Jane Kim
     role: postdoctoral researcher
     period: 2024–2025
