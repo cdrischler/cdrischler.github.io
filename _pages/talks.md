@@ -72,27 +72,27 @@ Since 2018, I have given more than 70 talks, including invited seminars and coll
 * Toward emulating nuclear reactions using eigenvector continuation, December 14, invited talk, Information and Statistics in Nuclear Experiment and Theory (ISNET) 8 conference (organizers: Danielewicz, Hjorth-Jensen, Lee et al.), Facility for Rare Isotope Beams (FRIB), East Lansing, MI, USA
 * Nuclear Equation of State with EFT Uncertainties Rigorously Quantified, November 19, invited plenary talk, The 10th International Workshop on Chiral Dynamics, Beijing, China
 * Fast & accurate emulation of two-body scattering observables, November 12, invited seminar, Nuclear Theory Seminar, Chalmers University of Technology, Gothenburg, Sweden
-* Equation of State of Dense Neutron-rich Matter at Zero Temperature, October 21, invited seminar, Biweekly Neutron Star Merger Meetings (organized by Sanjay Reddy), Network for Neutrinos, Nuclear Astrophysics, and Symmetries (N3AS)
+* Equation of State of Dense (Neutron-rich) Matter at Zero Temperature, October 21, invited seminar, Biweekly Neutron Star Merger Meetings (organized by Sanjay Reddy), Network for Neutrinos, Nuclear Astrophysics, and Symmetries (N3AS)
 * Toward emulating nuclear reactions using eigenvector continuation, October 13, contributed talk, 2021 Fall Meeting of the APS Division of Nuclear Physics
-* Efficient emulators for two-body scattering observables using eigenvector continuation, October 6, contributed Research Discussion at Facility for Rare Isotope Beams (FRIB), East Lansing, MI, USA
+* Efficient emulators for two-body scattering using eigenvector continuation, October 6, contributed Research Discussion at Facility for Rare Isotope Beams (FRIB), East Lansing, MI, USA
 * Efficient emulators for two-body scattering using eigenvector continuation, September 30, invited seminar, Nuclear Physics Seminar, Washington University in St. Louis, MO, USA
 * Equation of state constraints from chiral effective field theory and astrophysics, September 23, invited review talk, International Symposium on Nuclear Symmetry Energy (NuSym 2021; organizers: Maria Colonna, Giuseppe Verde)
-* Dense matter EOS and the QCD phase diagram, August 24, invited panelist for the group discussion (with Essick, Han, Holt, Ratti, Dexheimer), Seventh Physics and Astrophysics at the eXtreme (PAX-VII) Workshop (chairs: Andrew Steiner, Jocelyn Read)
+* Dense matter equation of state and the QCD phase diagram, August 24, invited panelist for the group discussion (with Essick, Han, Holt, Ratti, Dexheimer), Seventh Physics and Astrophysics at the eXtreme (PAX-VII) Workshop (chairs: Andrew Steiner, Jocelyn Read)
 * Rigorous uncertainty quantification of the nuclear EOS in the FRIB era, August 11, invited plenary talk, FRIB Early Achievement Award Presentation, Low-Energy Community Meeting (LECM)
-* Eigenvector Continuation for scattering with local chiral nucleon-nucleon and optical potentials, April 26, invited talk, workshop INT 21-1b: Nuclear Forces for Precision Nuclear Physics (organizers: Davoudi, Ekström, Holt, Tews), Institute for Nuclear Theory, Seattle, WA, USA
+* Eigenvector Continuation for scattering with local chiral NN and optical potentials, April 26, invited talk, workshop INT 21-1b: Nuclear Forces for Precision Nuclear Physics (organizers: Davoudi, Ekström, Holt, Tews), Institute for Nuclear Theory, Seattle, WA, USA
 * From chiral interactions to neutron stars and why EFT truncation errors matter, April 6, invited colloquium, Texas A&M University, College Station, TX, USA
 * Implications of chiral EFT truncation errors for neutron star properties, March 19, invited seminar, Nuclear Physics Seminar, Washington University in St. Louis, MO, USA
 * Nuclear EOS: uncertainty quantification and applications to neutron stars, March 8, invited seminar, UK Lockdown Nuclear Seminar, organized by the University of Liverpool and University of Manchester
 
 ## 2020 (virtual due to COVID pandemic)
 
-* Why correlated effective field theory uncertainties matter: nuclear symmetry energy, November 1, contributed talk, 2020 Fall Meeting of the APS Division of Nuclear Physics, Michigan State University, East Lansing, MI, USA
+* Why correlated EFT uncertainties matter: nuclear symmetry energy, November 1, contributed talk, 2020 Fall Meeting of the APS Division of Nuclear Physics, Michigan State University, East Lansing, MI, USA
 * Quantifying uncertainties in the nuclear-matter equation of state, August 10, contributed talk, Low-Energy Community Meeting (LECM), Facility for Rare Isotope Beams (FRIB), East Lansing, MI, USA
 * Quantifying uncertainties in the nuclear-matter equation of state, May 28, invited seminar, Institute for Nuclear Theory, Seattle, WA, USA
 
 ## 2019
 
-* Recent progress in the nuclear-matter equation of state from chiral effective field theory, September 27, invited talk, Next Frontiers in the Search for Dark Matter (organizers: Murayama, Baudis et al.), Galileo Galilei Institute, Florence, Italy
+* Recent progress in the nuclear-matter equation of state from chiral EFT, September 27, invited talk, Next Frontiers in the Search for Dark Matter (organizers: Murayama, Baudis et al.), Galileo Galilei Institute, Florence, Italy
 * Truncation errors in effective field theory for infinite nuclear matter, September 17, invited talk, Bayesian Inference in Subatomic Physics – A Marcus Wallenberg Symposium (organizers: Ekström, Forssén, Wesolowski), Chalmers University of Technology, Gothenburg, Sweden
 * Chiral interactions up to N3LO and nuclear saturation, July 11, invited talk, Nuclear Structure at the Crossroads (organizers: Furnstahl, Hammer, Schwenk), Institute for Nuclear Theory, Seattle, WA, USA
 * Dilute Fermi gas at fourth order in effective field theory, April 14, contributed talk, APS April Meeting, Denver, CO, USA
@@ -102,14 +102,13 @@ Since 2018, I have given more than 70 talks, including invited seminars and coll
 ## 2018
 
 * Many-Body Perturbation Theory at High Orders and the Dilute Fermi Gas, November 17, invited talk, Second N3AS Collaboration Meeting, Berkeley, CA, USA
-* Nuclear matter based on chiral effective field theory, October 26, invited plenary talk, on the occasion of receiving the Gerhard-Herzberg award, TU Darmstadt, Darmstadt, Germany
+* Kernmaterie basierend auf chiraler effektiver Feldtheorie (in German; "Nuclear matter based on chiral effective field theory"), October 26, invited plenary talk, on the occasion of receiving the Gerhard-Herzberg award, TU Darmstadt, Darmstadt, Germany
 * Many-Body Perturbation Theory for Nuclear Matter at High Orders, June 21, invited seminar, Institute for Nuclear Theory, Seattle, WA, USA
 * Many-Body Perturbation Theory for Nuclear Matter at High Orders, June 6, invited talk, New Ideas in Constraining Nuclear Forces (organizers: Ekström, Holt, Lynn, Tews), ECT*, Trento, Italy
 * Applications of Chiral Forces to Nuclear Matter and Neutron Stars, June 1, contributed talk, Thirteenth Conference on the Intersections of Particle and Nuclear Physics (organizers: Haxton, Casey), Palm Springs, CA, USA
 * Nuclear-Matter Equation of State from Chiral Effective Field Theory, May 29, contributed talk, Thirteenth Conference on the Intersections of Particle and Nuclear Physics (organizers: Haxton, Casey), Palm Springs, CA, USA
-* Many-body perturbation theory calculations of infinite nuclear matter at zero temperature, March 27, invited talk, workshop on Many-body perturbation theories in modern quantum chemistry and nuclear physics (organizers: Tichai, Giner, Duguet), CEA Saclay, France
+* MBPT calculations of infinite matter at zero temperature, March 27, invited talk, workshop on Many-body perturbation theories in modern quantum chemistry and nuclear physics (organizers: Tichai, Giner, Duguet), CEA Saclay, France
 * Nuclear Matter From Chiral Effective Field Theory, February 27, invited seminar, Lawrence Berkeley National Laboratory, Berkeley, CA, USA
 * Nuclear Matter From Chiral Effective Field Theory, February 15, invited seminar, The Ohio State University, Columbus, OH, USA
-* Weinberg eigenvalue analysis for chiral nucleon-nucleon interactions, February 9, invited seminar, Ohio University, Athens, OH, USA
-* Many-body perturbation theory calculations of infinite nuclear matter, February 7, invited seminar, Ohio University, Athens, OH, USA
+* Nuclear Matter From Chiral Effective Field Theory, February 7, invited seminar, Ohio University, Athens, OH, USA
 * Nuclear Matter From Chiral Effective Field Theory, January 12, invited talk, N3AS Collaboration meeting, San Diego, CA, USA
