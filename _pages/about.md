@@ -30,6 +30,14 @@ Learn more about my [research](/research/index.html), [publications](/publicatio
 
 {% include group-about-past.md %}
 
+## Group news
+
+* **Yoon Gyu Lee** graduated with his Ph.D. and was hooded at Ohio University's Fall Commencement ([video](https://youtu.be/83OqX9SvLXk?t=6491)). Congratulations, Dr. Lee! December 2026
+* Our paper introducing [GPDiff](https://github.com/ohiou-inpp-ntg/GPDiff), led by Yoon, was published in [Phys. Rev. C](https://doi.org/10.1103/zrv1-zb5b), December 2026
+* **Camden Kilton** was selected for the [Conference Experience for Undergraduates (CEU)](https://engage.aps.org/dnp/resources/ceu) at the 2026 APS DNP Fall Meeting in Philadelphia, where he presented a poster on Gaussian process modeling of the nuclear equation of state. He also received an award from the OHIO Undergraduate Travel Fund to support his trip. Congratulations, Camden! October 2026
+* **Yoon Gyu Lee** successfully defended his dissertation, August 2026
+* **Abhinav Giri** attended the [National Nuclear Physics Summer School](https://www.int.washington.edu/index.php/programs-and-workshops/nnpss-2026) in Seattle, where he also gave a talk on active learning emulators, July 2026
+
 ## In the news
 
 * [Reduced Basis Method and Active Learning Emulate Proton-Deuteron Scattering, Reducing Computational Costs](https://quantumzeitgeist.com/learning-reduced-basis-method-active-emulate-proton-deuteron-scattering/), November 2025
